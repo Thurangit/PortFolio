@@ -21,19 +21,13 @@ export const awards = [
 
 export const education = [
   {
-    title: { fr: "Microsoft Professional Project Management", en: "Microsoft Professional Project Management" },
+    title: { fr: " Microsoft Certified : Professional Project Management", en: "Microsoft Certified : Professional Project Management" },
     org: "Microsoft",
     year: 2026,
     kind: "cert",
     // status: { fr: "En cours", en: "In progress" }
   },
-  {
-    title: { fr: "Google Project Management", en: "Google Project Management" },
-    org: "Google",
-    year: 2026,
-    kind: "cert",
-    // status: { fr: "En cours", en: "In progress" }
-  },
+
   {
     title: { fr: "Microsoft Certified : Azure Fundamentals (AZ-900)", en: "Microsoft Certified: Azure Fundamentals (AZ-900)" },
     org: "Microsoft",
