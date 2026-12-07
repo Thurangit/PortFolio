@@ -31,8 +31,8 @@ export const education = [
   {
     title: { fr: "Microsoft Certified : Azure Fundamentals (AZ-900)", en: "Microsoft Certified: Azure Fundamentals (AZ-900)" },
     org: "Microsoft",
-    year: 2024,
-    hideDate: true,
+    year: 2025,
+    //hideDate: true,
     kind: "cert"
   },
   {
