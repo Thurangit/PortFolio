@@ -12,6 +12,17 @@ export const projects = [
     tech: ["Next.js", "ASP.NET Core", "C#", "SQL Server", "Cloudflare", "API Paiement", "WhatsApp / Meta API"]
   },
   {
+    title: "Commune Ebone",
+    category: "web",
+    year: 2026,
+    pin: 4,
+    private: false,
+    link: "https://commune-ebone.com",
+    client: "Commune Ebone",
+    description: { fr: "Conception et Réalisation du site web de la commune Ebone, optimisation SEO.", en: "Website for the Commune Ebone, SEO-optimised." },
+    tech: ["Blade", "PHP", "Tailwing css", "Bootstrap 5", "Laravel", "MySQL", "Cloudflare"]
+  },
+  {
     title: "Mapanes",
     category: "web",
     year: 2026,
